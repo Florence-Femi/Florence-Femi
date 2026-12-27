@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="GIS_GeoAI_GitHub_Banner.jpeg"
+       alt="GIS and GeoAI Banner"
+       width="100%">
+</p>
+
 # Oyinloye Florence Olufemi
 
 **Surveying and Geoinformatics Student | GIS | Remote Sensing | Machine Learning | GeoAI**
