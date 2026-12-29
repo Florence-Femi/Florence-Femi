@@ -10,7 +10,7 @@
 
 I am a Part 3 Surveying and Geoinformatics student at Obafemi Awolowo University, Nigeria, interested in leveraging geospatial technologies, remote sensing and machine learning to develop solutions to real-world problems.
 
-My interests lie in spatial data analysis, satellite image processing, computer vision and the application of artificial intelligence to geospatial challenges. I am continuously developing my technical skills through practical projects, research and collaborative learning.
+My interests lies in spatial data analysis, satellite image processing, computer vision and the application of artificial intelligence to geospatial challenges. I am continuously developing my technical skills through practical projects, research and collaborative learning.
 
 ## Areas of Interest
 
@@ -35,6 +35,10 @@ My interests lie in spatial data analysis, satellite image processing, computer 
 **1. Healthcare Accessibility Analysis – Ife Central LGA**
 
 A geospatial project investigating the accessibility of healthcare facilities across Ife Central LGA, identifying underserved areas through spatial analysis.
+
+**2. Building footprint extraction**
+
+A deep learning model (U-Net / Segment Anything) focused on Nigeria, intended for use in GIS software.
 
 ## Connect With Me
 
